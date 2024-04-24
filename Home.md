@@ -57,7 +57,7 @@ The business requirements outline the functional and non-functional requirements
 2. **Topic Modelling**: The application must correctly classify every review to a specific topic.
 3. **Generation of Insights/Comparisons/Suggestions**: The application must be able to generate textual insights and comparisons of review data.
 2. **Dashboard**: The application must include a dashboard that provides an overview of sentiment trends, comparisons with other banks, and in-depth analysis of individual reviews.
-3. **Data Visualisation**: The dashboard must utilise interactive visualizations to present data clearly and intuitively.
+3. **Data Visualisation**: The dashboard must utilise interactive visualisations to present data clearly and intuitively.
 4. **Scalability**: The application must be able to handle large volumes of feedback data efficiently.
 
 
