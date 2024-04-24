@@ -1,4 +1,4 @@
-On this page, we discuss an overview of sentiment analysis, the literature review conducted, as well as the case studies illustrating real world-applications of sentiment analysis in the banking industry. 
+On this page, we discuss an overview of sentiment analysis, case studies illustrating real world-applications of sentiment analysis in the banking industry, as well as literature review conducted. 
 
 
 
@@ -24,7 +24,7 @@ Some key advantages of sentiment analysis include:
 
 Sentiment analysis has a wide range of applications across various industries, helping organisations gain valuable insights from textual data. Some common use cases include:
 
-1. **Customer Feedback Analysis**: By assessing customer reviews and survey responses, companies can identify areas where their products or services excel and areas that need improvement. This feedback helps businesses make informed decisions about product development and customer service.
+1. **Customer Feedback Analysis**: By assessing customer reviews and survey responses, companies can identify areas where their products or services excel and areas that need improvement. This feedback helps businesses make informed decisions with regards to innovation and customer service.
 2. **Brand Monitoring**: Companies use sentiment analysis to track mentions of their brand across social media and other platforms. This allows them to gauge public perception and quickly respond to potential PR crises.
 3. **Market Research**: Sentiment analysis can provide insights into market trends and consumer preferences by analysing opinions and discussions online. This helps businesses stay ahead of competitors and tailor their offerings to current market demands.
 4. **Product Development**: Sentiment analysis can identify customer pain points and desires, informing product development and innovation. By understanding what customers value, businesses can create products that better meet their needs.
@@ -38,7 +38,7 @@ Sentiment analysis has various practical applications within the banking industr
 
 ### Understanding Customer Attitudes
 
-Gaining insights into customer attitudes is a key application of sentiment analysis in banking. Banks can use Artifical Intelligence (AI) software to process large volumes of customer feedback from surveys, open-ended forms, and social media posts. By understanding customers' overall sentiments—whether positive, negative, or neutral—banks can make informed adjustments to their customer service and acquisition strategies. For instance, the Bank of Italy conducted an AI project that analysed tweets about several European banks to understand customer perceptions and forecast preferences (Bharadwaj, 2019).
+Gaining insights into customer attitudes is a key application of sentiment analysis in banking. Banks can use Artifical Intelligence (AI) software to process large volumes of customer feedback from surveys, open-ended forms, and social media posts. By understanding customers' overall sentiments, banks can make informed adjustments to their customer service and acquisition strategies. For instance, the Bank of Italy conducted an AI project that analysed tweets about several European banks to understand customer perceptions and forecast preferences (Bharadwaj, 2019).
 
 ### Equity Investing
 
@@ -59,7 +59,7 @@ The literature review of sentiment analysis techniques explores the various meth
 
 Three techniques were evaluated for sentiment analysis, each offering different advantages depending on the use case.
 
-- **TextBlob**: A Python library that uses the Natural Language Toolkit (NLTK) for natural language processing (NLP) tasks, including sentiment analysis. TextBlob stands out for its multilingual support, simplicity, and user-friendly interface. However, it relies on pre-trained models, which can limit its performance on domain-specific data or complex texts. Despite these constraints, its ease of use makes it a popular choice for straightforward sentiment analysis tasks (TextBlob, n.d.).
+- **TextBlob**: A Python library that uses the Natural Language Toolkit (NLTK) for NLP tasks, including sentiment analysis. TextBlob stands out for its multilingual support, simplicity, and user-friendly interface. However, it relies on pre-trained models, which can limit its performance on domain-specific data or complex texts. Despite these constraints, its ease of use makes it a popular choice for straightforward sentiment analysis tasks (TextBlob, n.d.).
 - **VADER**: Valence Aware Dictionary and Sentiment Reasoner (VADER) is a lexicon and rule-based approach that specialises in assessing short, informal texts, such as social media content. VADER offers speed and simplicity, making it well-suited for real-time applications and handling large datasets. It excels in interpreting slang, emoticons, and casual language, but may struggle with longer, more complex texts and may lack adaptability to changing linguistic trends due to its fixed lexicon (Bajaj, 2023).
 - **Transformer-based Models**: Advanced deep learning models such as Bidirectional Encoder Representations from Transformers (BERT) have become the state-of-the-art in sentiment analysis. These models excel in understanding complex and nuanced texts due to their deep learning architectures, providing high accuracy and context-aware predictions. They are well-suited for handling large datasets and lengthy texts but may require significant memory and processing power. Additionally, specialised knowledge is often necessary for implementation and fine-tuning (Lokare, 2023).
     - **Models selected**: The transformer models include Aift, which is optimised for reviews with multiple labels, as well as roBERTa and BERTweet, two of the most popular sentiment analysis models, reflecting their high level of reliability.
@@ -67,9 +67,9 @@ Three techniques were evaluated for sentiment analysis, each offering different 
 ### Evaluation of techniques:
 
 <div align="center"> 
-<img src="https://gcdnb.pbrd.co/images/rHLnHFkrqida.png?o=1" alt="Accuracy" width="400"> 
-<img src="https://gcdnb.pbrd.co/images/H2Z3v0zGIJZm.png?o=1" alt="Precision" width="400"> 
-<img src="https://gcdnb.pbrd.co/images/CDBTKQZRGrTk.png?o=1" alt="Recall" width="400"> 
+<img src="https://gcdnb.pbrd.co/images/rHLnHFkrqida.png?o=1" alt="Accuracy" width="350"> 
+<img src="https://gcdnb.pbrd.co/images/H2Z3v0zGIJZm.png?o=1" alt="Precision" width="350"> 
+<img src="https://gcdnb.pbrd.co/images/CDBTKQZRGrTk.png?o=1" alt="Recall" width="350"> 
 </div>
 
 In our evaluation of the various models using a curated testing dataset, BERTweet emerged as the top performer across all assessed metrics, as evidenced by the generated plots. In particular, BERTweet performed the best in terms of recall, where it demonstrated a strong ability to detect negative sentiment accurately, thereby reducing the chance of missing critical negative feedback. This strength is especially valuable for applications where capturing all nuances of sentiment, particularly negative ones, is crucial for actionable insights and decision-making.
