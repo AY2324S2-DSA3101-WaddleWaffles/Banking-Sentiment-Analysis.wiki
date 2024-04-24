@@ -67,9 +67,9 @@ Three techniques were evaluated for sentiment analysis, each offering different 
 ### Evaluation of techniques:
 
 <div align="center"> 
-<img src="https://gcdnb.pbrd.co/images/rHLnHFkrqida.png?o=1" alt="Accuracy" width="500"> 
-<img src="https://gcdnb.pbrd.co/images/H2Z3v0zGIJZm.png?o=1" alt="Precision" width="500"> 
-<img src="https://gcdnb.pbrd.co/images/CDBTKQZRGrTk.png?o=1" alt="Recall" width="500"> 
+<img src="https://gcdnb.pbrd.co/images/rHLnHFkrqida.png?o=1" alt="Accuracy" width="450"> 
+<img src="https://gcdnb.pbrd.co/images/H2Z3v0zGIJZm.png?o=1" alt="Precision" width="450"> 
+<img src="https://gcdnb.pbrd.co/images/CDBTKQZRGrTk.png?o=1" alt="Recall" width="450"> 
 </div>
 
 In our evaluation of the various models using a curated testing dataset, BERTweet emerged as the top performer across all assessed metrics, as evidenced by the generated plots. In particular, BERTweet performed the best in terms of recall, where it demonstrated a strong ability to detect negative sentiment accurately, thereby reducing the chance of missing critical negative feedback. This strength is especially valuable for applications where capturing all nuances of sentiment, particularly negative ones, is crucial for actionable insights and decision-making.
