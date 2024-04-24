@@ -4,6 +4,7 @@ On this page, we delve into our unit testing approach, focusing on the tools, st
 <div align="center"> 
 <img src="https://gcdnb.pbrd.co/images/0rXQqzUHAFLm.png?o=1" alt="Sentiment Analysis" width="800"> 
 </div>
+
 Unit testing plays a crucial role in identifying and mitigating bugs and errors in our codebase. By subjecting individual units of code to testing, we can detect and address issues early in the development cycle, preventing them from escalating into larger problems during integration or deployment phases. Additionally, unit tests provide a safety net for refactoring and code changes, ensuring that existing functionalities remain intact after modifications.
 
 ## Testing Framework: pytest
