@@ -11,6 +11,6 @@
 
 # Introduction
 
-Welcome to the wiki page of WaddleWaffles' sentiment analysis project developed for GXS Bank. This product leverages natural language processing techniques to analyse customer feedback from the bank's mobile application. The goal is to enhance customer understanding and improve service excellence through data-driven insights.
+Welcome to the wiki page of WaddleWaffles' sentiment analysis project developed for GXS Bank. Our application leverages natural language processing techniques to analyse customer feedback from the bank's mobile application. The goal is to enhance customer understanding and improve service excellence through data-driven insights.
 
 To dive into the details of the project, please refer to the sidebar on the right.
