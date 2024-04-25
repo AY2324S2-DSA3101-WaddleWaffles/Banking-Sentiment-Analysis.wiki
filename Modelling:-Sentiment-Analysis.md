@@ -55,7 +55,7 @@ Using these insights, the bank increased teller availability during peak times. 
 
 The literature review of sentiment analysis techniques explores the various methods available for evaluating text sentiment and their effectiveness in capturing nuanced opinions from large datasets. These insights help identify best practices and guide the selection of the most appropriate models for our use case.
 
-### Sentiment Analysis Techniques:
+### Techniques Evaluated:
 
 Three techniques were evaluated for sentiment analysis, each offering different advantages depending on the use case.
 
@@ -64,7 +64,7 @@ Three techniques were evaluated for sentiment analysis, each offering different 
 - **Transformer-based Models**: Advanced deep learning models such as Bidirectional Encoder Representations from Transformers (BERT) have become the state-of-the-art in sentiment analysis. These models excel in understanding complex and nuanced texts due to their deep learning architectures, providing high accuracy and context-aware predictions. They are well-suited for handling large datasets and lengthy texts but may require significant memory and processing power. Additionally, specialised knowledge is often necessary for implementation and fine-tuning (Lokare, 2023).
     - **Models selected**: The transformer models include Aift, which is optimised for reviews with multiple labels, as well as roBERTa and BERTweet, two of the most popular sentiment analysis models, reflecting their high level of reliability.
 
-### Evaluation of techniques:
+### Results:
 
 <div align="center"> 
 <img src="https://gcdnb.pbrd.co/images/rHLnHFkrqida.png?o=1" alt="Accuracy" width="400"> 
