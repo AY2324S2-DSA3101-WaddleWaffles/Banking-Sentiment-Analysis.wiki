@@ -44,8 +44,13 @@ As AI continues to advance and permeate various aspects of society, explainable 
 
 
 ## Real-Word Application in the Banking Industry
+Explainable AI (XAI) plays a crucial role in the banking industry, as it enhances transparency, accountability, and trust in AI-driven financial processes. Some real-world applications of explainable AI in the banking industry include:
 
+- **Credit Risk Assessment**: Explainable AI can provide insights into how credit scores and lending decisions are made. This transparency helps lenders understand the key factors influencing credit decisions and allows them to address potential biases and ensure fairness in the process (X, 2023).
+- **Fraud Detection**: Explainable AI can be used to analyse transactions and identify suspicious patterns indicative of fraud. By understanding how the model detects fraud, bank employees can verify its accuracy and make better decisions when investigating flagged transactions (Orbograph, 2023).
+- **Loan Approval Processes**: Explainable AI can offer insights into why certain loan applications are approved or denied. This transparency helps both customers and lenders understand the decision-making process, reducing confusion and potential disputes.
 
+Explainable AI enables banks to better understand and manage the models they use, ensuring that decisions made by AI systems are fair, ethical, and in line with regulatory requirements.
 
 
 
@@ -64,7 +69,19 @@ The two most prominent strategies for explainable AI include Local Interpretable
 ### Results
 <div align="center"> 
 <img src="https://gcdnb.pbrd.co/images/k9QvizOQVoOr.png?o=1" alt="LIME output" width="400"> 
+</div>
+
+<div align="center"> 
+Output of LIME 
+</div>
+
+
+<div align="center"> 
 <img src="https://gcdnb.pbrd.co/images/4RFnItoiPlq3.png?o=1" alt="SHAP output" width="400"> 
+</div>
+
+<div align="center"> 
+Output of SHAP 
 </div>
 
 Both methods identified "not" as a significant keyword that led to the classification of negative sentiment. LIME also highlighted "sucks" as influential. Although LIME performed well, SHAP was preferred due to its faster inference time. SHAP completed its analysis in 8 seconds, while LIME took 28 seconds. Given the project's requirements, SHAP's speed was prioritised over the slight performance advantage of LIME, enabling efficient handling of the large volume of review data.
@@ -75,8 +92,12 @@ Ateşli, H. (2023, December 23). [Explainable AI with SHAP - Hepsiburada Data Sc
 
 Glover, E. (2023, June 23). [Explainable AI, explained.](https://builtin.com/artificial-intelligence/explainable-ai) Built In.
 
+Orbograph. (2023, October 4). [Explainable AI: Transparency important to fraud detection.](https://orbograph.com/explainable-ai-transparency-important-to-fraud-detection/)
+
 Ribeiro, M. T. (2016, April 2). [LIME - Local Interpretable Model-Agnostic Explanations.](https://homes.cs.washington.edu/~marcotcr/blog/lime/)
 
 Vorotyntsev, D. (2023, September 25). [What’s Wrong with LIME - Towards Data Science.](https://towardsdatascience.com/whats-wrong-with-lime-86b335f34612) Medium. 
 
 Welcome to the SHAP documentation. (n.d.). [Welcome to the SHAP documentation — SHAP latest documentation.](https://shap.readthedocs.io/en/latest/)
+
+X, I. (2023, November 19). [Use cases of explainable AI (XAI) across various sectors.](https://medium.com/@inspirexnewsletter/use-cases-of-explainable-ai-xai-across-various-sectors-ffa7d7fa1778) Medium.
