@@ -68,7 +68,7 @@ For example, Mastercard recently launched a generative AI model to help banks de
 
 The literature review of text generation aims to assess different text generation models and identify the most suitable one for producing insights, comparisons, and suggestions efficiently and quickly.
 
-### Text Generation Techniques:
+### Techniques Evaluated:
 
 Three text generation models were considered for this assessment: GPT-2, Gemma-2b-it, and Mixtral-8x7B-Instruct-v0.1. The evaluation focused on their output coherence and inference time.
 
@@ -76,7 +76,7 @@ Three text generation models were considered for this assessment: GPT-2, Gemma-2
 - **Gemma-2b-it**: Gemma-2b-it is a lightweight, decoder-only model from Google's Gemma family. It performs well in tasks such as question answering, summarisation, and reasoning. This model's compact size and versatility make it practical for deployment in various environments and fine-tuning for specific use cases. Like other language models, Gemma-2b-it may have limitations such as biases and challenges in handling nuanced language or providing complete factual accuracy (HuggingFace, 2024).
 - **Mixtral-8x7B-Instruct-v0.1**: It is a large language model developed with a Sparse Mixture of Experts (SMoE) architecture, which excels in generating high-quality text across a variety of tasks. It has demonstrated superior performance compared to many predecessors like Llama-2-70B. However, Mixtral lacks built-in moderation mechanisms, which can pose challenges in controlling output for sensitive or inappropriate content (Unreal Speech, 2024). 
 
-### Evaluation of techniques:
+### Results:
 
 To assess the models' ability to recognise trends and generate logical outputs, a specific prompt was used: 
 
