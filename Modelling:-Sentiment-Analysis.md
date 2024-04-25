@@ -10,6 +10,18 @@ On this page, we discuss an overview of sentiment analysis, case studies illustr
 
 Sentiment analysis, also known as opinion mining, is a natural language processing (NLP) technique that identifies and categorises opinions expressed in text as positive, neutral, or negative. It is widely used across various industries, such as e-commerce and banking, to gain insights into customer opinions and improve services. 
 
+## How Does Sentiment Analysis Work?
+
+Sentiment analysis involves assessing text to determine its emotional tone and assign it a sentiment score. This process helps categorise content as positive, neutral, or negative based on an Artifical Intelligence (AI) model trained on large amounts of text data.
+
+The basic process for sentiment analysis of text documents consists of the following steps:
+
+1. **Text Breakdown**: Each text document is broken down into individual components such as sentences, phrases, tokens, and parts of speech.
+2. **Sentiment Identification**: For each phrase and component, the AI model identifies the presence of sentiment or emotional tone.
+3. **Sentiment Scoring**: Each phrase and component is then assigned a sentiment score on a scale from -1 (very negative) to +1 (very positive), indicating the emotional tone of the text.
+
+By following these steps, sentiment analysis provides a structured approach to analysing and classifying the emotional tone of text, enabling better understanding and insights into large volumes of written communication.
+
 ## Why is Sentiment Analysis important?
 
 Sentiment analysis is becoming an essential tool for monitoring and understanding sentiment across different forms of data. With people expressing their opinions and emotions more freely than ever, sentiment analysis allows brands to automatically assess consumer feedback such as survey responses, reviews, and social media comments. This information helps them tailor products and services to better meet their customers' needs, enabling more informed decision-making (Kalita, 2022).
@@ -38,7 +50,7 @@ Sentiment analysis has various practical applications within the banking industr
 
 ### Understanding Customer Attitudes
 
-Gaining insights into customer attitudes is a key application of sentiment analysis in banking. Banks can use Artifical Intelligence (AI) software to process large volumes of customer feedback from surveys, open-ended forms, and social media posts. By understanding customers' overall sentiments, banks can make informed adjustments to their customer service and acquisition strategies. For instance, the Bank of Italy conducted an AI project that analysed tweets about several European banks to understand customer perceptions and forecast preferences (Bharadwaj, 2019).
+Gaining insights into customer attitudes is a key application of sentiment analysis in banking. Banks can use AI software to process large volumes of customer feedback from surveys, open-ended forms, and social media posts. By understanding customers' overall sentiments, banks can make informed adjustments to their customer service and acquisition strategies. For instance, the Bank of Italy conducted an AI project that analysed tweets about several European banks to understand customer perceptions and forecast preferences (Bharadwaj, 2019).
 
 ### Equity Investing
 
