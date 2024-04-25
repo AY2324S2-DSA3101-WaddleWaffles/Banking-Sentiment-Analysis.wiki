@@ -75,6 +75,7 @@ The two most prominent strategies for explainable AI include Local Interpretable
 Output of LIME 
 </div>
 
+<br/>
 
 <div align="center"> 
 <img src="https://gcdnb.pbrd.co/images/4RFnItoiPlq3.png?o=1" alt="SHAP output" width="400"> 
