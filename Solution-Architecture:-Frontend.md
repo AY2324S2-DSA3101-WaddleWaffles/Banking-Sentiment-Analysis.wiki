@@ -50,24 +50,35 @@ The first tab of our dashboard provides a holistic overview of the sentiment rat
 **1. Total number of reviews:**  Users can reference the total number of reviews displayed at the top of the tab to better understand the percentage in relation to absolute numbers.
 
 **2. Line chart for time series analysis:** 
+
 ![line chart][overview-linechart]
+
 ![info button][infobutton]
+
 This chart offers a dynamic portrayal of trends in average rating over time, displaying data points aggregated by week for a date range of 90 days or less, and by month for longer periods. The dates on the x-axis represent the Monday of each week, with a Popover info button available for users to clarify the change in scale of the x-axis according to the selected date period, preventing misinterpretation of data.
 
 **3. Donut chart for average rating:** 
+
 ![donut chart][donutchart]
+
 This chart provides users with an immediate overview of the application's sentiments based on the average rating.
 
 4. **Bar chart for sentiment analysis by topic:** 
+
 ![bar chart for sentiment analysis][overview-barchart]
+
 Sentiments are classified by topics such as interface, speed and security, enabling users to gain a nuanced understanding of customer perceptions. In particular, the proportions of each sentiment guides prioritisation of areas for improvement, and thus indicates where resources should be allocated to enhance the overall customer experience.
 
 **5. Topic filter:** 
+
 ![topic filter][topicfilter]
+
 Users can utilise this filter to select specific features for inspection from the data retrieved. They might be interested in specific topics or categories, hence this feature places emphasis on the information that is most relevant to them, reducing clutter.
 
 **6. Table for generated insights from LLM:** 
+
 ![overview insights][overview-insights]
+
 Insights are tagged with corresponding ratings and grouped into three main categories: 
 - Negative: Identifies areas with relatively low ratings; 
 - Positive: Highlights areas users found useful or good;
