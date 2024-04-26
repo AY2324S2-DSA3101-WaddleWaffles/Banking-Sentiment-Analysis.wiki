@@ -52,10 +52,12 @@ The first tab of our dashboard provides a holistic overview of the sentiment rat
 **2. Line chart for time series analysis:** 
 
 <p align="center">
-  <img src="[overview-linechart]" alt="line chart">
+  <img src="https://gcdnb.pbrd.co/images/DqxUeAtNGED6.jpg?o=1" alt="line chart">
 </p>
 
-![info button][infobutton]
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/kECPxPAwIhG9.png?o=1" alt="info button">
+</p>
 
 This chart offers a dynamic portrayal of trends in average rating over time, displaying data points aggregated by week for a date range of 90 days or less, and by month for longer periods. The dates on the x-axis represent the Monday of each week, with a Popover info button available for users to clarify the change in scale of the x-axis according to the selected date period, preventing misinterpretation of data.
 
@@ -72,14 +74,17 @@ This chart provides users with an immediate overview of the application's sentim
 Sentiments are classified by topics such as interface, speed and security, enabling users to gain a nuanced understanding of customer perceptions. In particular, the proportions of each sentiment guides prioritisation of areas for improvement, and thus indicates where resources should be allocated to enhance the overall customer experience.
 
 **5. Topic filter:** 
-
-![topic filter][topicfilter]
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/VkG3zovNAUgN.png?o=1 " alt="topic filter">
+</p>
 
 Users can utilise this filter to select specific features for inspection from the data retrieved. They might be interested in specific topics or categories, hence this feature places emphasis on the information that is most relevant to them, reducing clutter.
 
 **6. Table for generated insights from LLM:** 
 
-![overview insights][overview-insights]
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/fh4XummimtoS.jpg?o=1 " alt="overview insights" width="500">
+</p>
 
 Insights are tagged with corresponding ratings and grouped into three main categories: 
 - Negative: Identifies areas with relatively low ratings; 
