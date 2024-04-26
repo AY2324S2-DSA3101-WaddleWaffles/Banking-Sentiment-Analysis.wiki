@@ -169,5 +169,5 @@ To provide clarity about the change in axis scaling for the charts with time-ser
 
 ## References
 
-ThemeForest. (n.d.). Frontend Dashboard Website Templates. https://www.google.com/imgres?imgurl=https://themeforest.img.customer.envatousercontent.com/files/446676596/03_preview.png?auto%3Dcompress%252Cformat%26fit%3Dcrop%26crop%3Dtop%26w%3D590%26h%3D300%26s%3D429b8376ac03bc24029e9351e2b37546&tbnid=vY9uXqMjjj7_zM&
+ThemeForest. (n.d.). [Frontend Dashboard Website Templates.](https://www.google.com/imgres?imgurl=https://themeforest.img.customer.envatousercontent.com/files/446676596/03_preview.png?auto%3Dcompress%252Cformat%26fit%3Dcrop%26crop%3Dtop%26w%3D590%26h%3D300%26s%3D429b8376ac03bc24029e9351e2b37546&tbnid=vY9uXqMjjj7_zM&)
 
