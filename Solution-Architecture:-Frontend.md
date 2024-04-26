@@ -2,7 +2,7 @@ On this page, we will discuss the architecture we utilised for the frontend and 
 
 <!-- SOLUTION ARCHITECTURE -->
 ## Solution Architecture
-![Solution Architecture][solution-architecture]\
+![Solution Architecture][solution-architecture]
 The frontend architecture embraces a component-based approach, each responsible for a specific piece of functionality or UI element.This design paradigm enables easier management, maintenance, and scalability of the application, fostering a more organised and efficient development process.
 
 <!-- DIRECTORY STRUCTURE -->
@@ -55,7 +55,7 @@ The first tab of our dashboard provides a holistic overview of the sentiment rat
   <img src="[overview-linechart]" alt="line chart">
 </p>
 
-<p align="center"> <img-src= "[infobutton]"/> </p>
+![info button][infobutton]
 
 This chart offers a dynamic portrayal of trends in average rating over time, displaying data points aggregated by week for a date range of 90 days or less, and by month for longer periods. The dates on the x-axis represent the Monday of each week, with a Popover info button available for users to clarify the change in scale of the x-axis according to the selected date period, preventing misinterpretation of data.
 
