@@ -117,7 +117,7 @@ Post feedback, we implemented three separate tabs, fulfilling each primary objec
 
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/Z0JSeFAf9rpF.png?o=1" width="400">
+  <img src="https://gcdnb.pbrd.co/images/sFXwRmlsTLzK.jpg?o=1" width="400">
 </p>
 
 ### Changes across all components
