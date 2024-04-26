@@ -133,11 +133,12 @@ In addition, the *Percentage by Sentiment* line graph was replaced with actual i
 
 We also adjusted the donut chart to indicate “(out of 5 stars)” beside the chart for better clarity.
 
+### Replacing word cloud
+
 <p align="center">
   <img src="https://gcdnb.pbrd.co/images/Mh0sZmv8aqQd.png?o=1" alt="topwords" width="400">
 </p>
 
-### Replacing word cloud
 While word clouds provide a quick visualisation of word frequency, we sought a more detailed analysis by showcasing important word frequencies for all reviewed features. Given the varying number of available features, generating word clouds for each feature would result in cluttered visuals, as mentioned in our first user interview. Hence, we replaced the word cloud with the top words of higher frequencies and higher sentiment significance, presenting the words directly, allowing for a more straightforward and visually-engaging approach.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
