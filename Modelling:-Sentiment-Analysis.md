@@ -1,4 +1,4 @@
-On this page, we discuss an overview of sentiment analysis, case studies illustrating real world-applications of sentiment analysis in the banking industry, as well as literature review conducted. 
+On this page, we discuss an overview of sentiment analysis, case studies illustrating real world-applications of sentiment analysis in the banking industry, literature review conducted, and our implementation in the project.
 
 
 
