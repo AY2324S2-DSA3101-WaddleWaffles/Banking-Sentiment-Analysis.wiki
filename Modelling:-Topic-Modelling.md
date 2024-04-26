@@ -62,6 +62,20 @@ We evaluated three strategies for topic modelling in our project:
 
 While all strategies exhibit accuracy below 0.7, we found that directly deploying zero-shot classification with BART-large-mnli yielded better results compared to using cosine similarity. Therefore, we decided to utilise BART-large-mnli for zero-shot topic modelling in our project.
 
+## Usage in the Project
+
+By utilising the `transformers` library, specifically the `pipeline` module (details [here](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/blob/main/server/models/topic_model.py)), we conveniently make use of `facebook/bart-large-mnli` model for our zero-shot topic modelling:
+```
+self.pipe = pipeline("zero-shot-classification", model="facebook/bart-large-mnli")
+```
+
+The pipeline is then called with the review to analyse, along with the topic words we want to use:
+```
+result = self.pipe(review, associated_words)
+```
+
+The results are then compiled and used within our data pipeline.
+
 ## References
 Clark, S. (2024, April 15). [Unlocking the voice of customer with AI.](https://www.cmswire.com/customer-experience/unlocking-the-voice-of-customer-with-ai/)  CMSWire.com. 
 
