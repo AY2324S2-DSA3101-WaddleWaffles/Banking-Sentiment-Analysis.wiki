@@ -36,7 +36,14 @@ client/
 
 <!-- DASHBOARD -->
 ### Dashboard 
+Our dashboard serves as a comprehensive tool, offering insights and analysis crucial for informed decision-making within the realm of customer experience management. Designed with clarity and purpose, our dashboard consists of three distinct tabs, addressing specific objectives.
+1. Overview of GXS (referenced as *Overview*)
+2. Comparison with Competitors (referenced as *Comparison*)
+3. Individual GXS Bank Reviews (referenced as *Product Reviews*)
 
+Tooltips have been implemented for most charts on the *Overview* and *Comparison* tabs to improve understanding of the values displayed. This helps users interpret the data accurately. Moreover, tooltips make our dashboard more interactive by allowing users to hover over elements and instantly access relevant details, engaging users and facilitating a hands-on approach (Shah, 2023).
+
+<! -- REFERENCES -->
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [solution-architecture]: https://gcdnb.pbrd.co/images/w5cdR9nTUoAf.png?o=1
