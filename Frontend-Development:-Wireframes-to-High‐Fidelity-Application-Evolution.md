@@ -1,4 +1,4 @@
-On this page, we cover our frontend devlopment process - user interviews, our different drafts and the changes we made.
+On this page, we cover our frontend development process - user interviews, our different drafts and the changes we made.
 
 <!-- TABLE OF CONTENTS -->
 <details>
