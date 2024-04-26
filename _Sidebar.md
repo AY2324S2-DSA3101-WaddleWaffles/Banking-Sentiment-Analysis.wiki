@@ -27,6 +27,9 @@
 
 [Wireframes to High-Fidelity Application Evolution](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/wiki/Frontend-Development:-Wireframes-to-High%E2%80%90Fidelity-Application-Evolution)
 
+## Backend Development
+[Database](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/wiki/Backend-Development:-Database)
+
 ## Modelling Techniques
 
 [Sentiment Analysis](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/wiki/Modelling:-Sentiment-Analysis)
