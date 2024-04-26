@@ -27,7 +27,7 @@ On this page, we cover our frontend devlopment process - user interviews, our di
 
 We initially structured the dashboard with two tabs. A date filter feature enables users to select reviews from specified date ranges across both pages. 
 
-### First tab - "Statistics"
+### First tab - *Statistics*
 
 The first tab, labelled "Statistics," would host six components. These components present statistical information through bar graphs and line charts, providing users with an overview of sentiment analysis:
 
