@@ -51,7 +51,9 @@ The first tab of our dashboard provides a holistic overview of the sentiment rat
 
 **2. Line chart for time series analysis:** 
 
-<p align="center"> <img-src= "[overview-linechart]"/> </p>
+<p align="center">
+  <img src="[overview-linechart]" alt="line chart">
+</p>
 
 <p align="center"> <img-src= "[infobutton]"/> </p>
 
