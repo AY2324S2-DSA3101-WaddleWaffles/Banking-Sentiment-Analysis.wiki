@@ -71,7 +71,9 @@ To run pytest and execute our unit tests, follow these steps:
     ```
 
 You should see each test being executed in your terminal with the '-v' flag enabled.
-
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/XfQMcMYNQmGJ.png?o=1" alt="sentiment analysis bar chart">
+</p>
 
 ## Conclusion
 
