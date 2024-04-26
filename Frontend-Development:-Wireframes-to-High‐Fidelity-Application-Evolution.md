@@ -1,5 +1,3 @@
-<a name="readme-top"></a>
-
 On this page, we cover our frontend devlopment process - user interviews, our different drafts and the changes we made.
 
 <!-- TABLE OF CONTENTS -->
@@ -72,8 +70,6 @@ To gain insights into the specific issue at hand and identify areas of strength 
 
 To convey possible solutions to the problems identified from the reviews directly to the users.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## First User Interview and Feedback
 
 Upon launching the first prototype frontend webpage, we arranged feedback sessions with Professor Sergio and the GXS CX Team to identify areas of improvement. 
@@ -98,10 +94,6 @@ The word cloud was found to be ineffective in conveying their intended messages.
 **Feedback 3:** The GXS CX team requested conducting analysis on review ratings, in addition to sentiment analysis.
 
 **Feedback 4:** To adopt a more aesthetically pleasing colour scheme for the web page
-
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 
 <!-- SECOND PROTOTYPE -->
 
@@ -141,8 +133,6 @@ We also adjusted the donut chart to indicate “(out of 5 stars)” beside the c
 
 While word clouds provide a quick visualisation of word frequency, we sought a more detailed analysis by showcasing important word frequencies for all reviewed features. Given the varying number of available features, generating word clouds for each feature would result in cluttered visuals, as mentioned in our first user interview. Hence, we replaced the word cloud with the top words of higher frequencies and higher sentiment significance, presenting the words directly, allowing for a more straightforward and visually-engaging approach.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 
 <!-- SECOND USER INTERVIEW -->
 
@@ -153,7 +143,6 @@ Our product has garnered positive feedback from our peers and professor during t
 1. The date axis of the line chart on the *Comparison* tab 
 2. Ambiguous naming of the *Product Reviews* component which misled users to believe that the reviews encompassed those of competitor banks
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Final Modifications
 
@@ -177,8 +166,6 @@ Next, we added an option for users to filter by topics (e.g. services, login and
 
 To provide clarity about the change in axis scaling for the charts with time-series analysis according to user-selected date intervals, we added an *Info* icon to provide information on when ratings are aggregated weekly (<= 3 months interval) and monthly (> 3 months interval).
 
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## References
 
