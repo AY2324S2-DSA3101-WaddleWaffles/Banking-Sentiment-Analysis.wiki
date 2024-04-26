@@ -131,7 +131,7 @@ Our second tab facilitates a comparative analysis of GXS Bank against competitor
   <img src="https://gcdnb.pbrd.co/images/7UM91DVx2RD5.png?o=1" alt="timeseries" width="700">
 </p>
 
-The line chart displays the average review ratings for each bank over time, based on the user's selected date filter. The graph utilises distinct colours to enhance clarity and accessibility, aiding users in quickly interpreting and deriving insights from the chart. Filter buttons at the bottom of the line chart enable users to customise their data viewing experience according to their interests and analytical needs. Additionally, a Popover button, similar to that in the *Overview* tab, is present for supplementary information.
+The line chart displays the average review ratings for each bank over time, based on the user's selected date filter. The graph utilises distinct colours to enhance clarity and accessibility, aiding users in quickly interpreting and deriving insights from the chart (Fass, n,d.). Filter buttons at the bottom of the line chart enable users to customise their data viewing experience according to their interests and analytical needs. Additionally, a Popover button, similar to that in the *Overview* tab, is present for supplementary information.
 
 
 **2. Table of Review Counts:** 
