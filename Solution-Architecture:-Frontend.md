@@ -34,7 +34,7 @@ client/
 
 <!-- DASHBOARD -->
 ## Dashboard 
-Our dashboard serves as a comprehensive tool, offering insights and analysis crucial for informed decision-making within the realm of customer experience management. Designed with clarity and purpose, our dashboard consists of three distinct tabs, addressing specific objectives.
+Our dashboard serves as a comprehensive tool, offering insights and analysis crucial for informed decision-making within the realm of customer experience management. We used React to create the application and utilised Mantine as the React Components library. Designed with clarity and purpose, our dashboard consists of three distinct tabs, addressing specific objectives.
 1. Overview of GXS (referenced as *Overview*)
 2. Comparison with Competitors (referenced as *Comparison*)
 3. Individual GXS Bank Reviews (referenced as *Product Reviews*)
