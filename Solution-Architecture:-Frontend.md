@@ -244,4 +244,4 @@ Fass, M (n.d.) Colour Theory in Dashboard Design. Fresh BI. https://www.freshbi.
 [solution-architecture]: https://gcdnb.pbrd.co/images/w5cdR9nTUoAf.png?o=1
 [product-page1]: https://gcdnb.pbrd.co/images/37lQXfk5qQu7.png?o=1
 [product-page2]: https://gcdnb.pbrd.co/images/i7tLBqRgVbNe.png?o=1
-[product-page3]: https://gcdnb.pbrd.co/images/CY62XqRhEgGb.png?o=1
+[product-page3]: https://gcdnb.pbrd.co/images/rTy9jYNT3MqC.png?o=1
