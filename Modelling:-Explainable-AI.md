@@ -87,6 +87,22 @@ Output of SHAP
 
 Both methods identified "not" as a significant keyword that led to the classification of negative sentiment. LIME also highlighted "sucks" as influential. Although LIME performed well, SHAP was preferred due to its faster inference time. SHAP completed its analysis in 8 seconds, while LIME took 28 seconds. Given the project's requirements, SHAP's speed was prioritised over the slight performance advantage of LIME, enabling efficient handling of the large volume of review data.
 
+
+## Usage in the Project
+
+By utilising the `shap` library (details [here](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/blob/main/server/explainer/explainer.py)), we first initialise the `Explainer` class within `shap` with our sentiment analysis model:
+```
+self.explainer = shap.Explainer(model)
+```
+
+We then input the review text to identify the important words:
+```
+shap_values = self.explainer([text], silent=True)
+```
+
+The results are then compiled and used within our data pipeline.
+
+
 ## References
 
 Ateşli, H. (2023, December 23). [Explainable AI with SHAP - Hepsiburada Data Science and Analytics - Medium.](https://medium.com/hepsiburada-data-science/explainable-ai-with-shap-6f629dfa6eef) Medium.
