@@ -1,4 +1,4 @@
-On this page, we discuss an overview of text generation, case studies illustrating real world-applications of text generation in the banking industry, as well as literature review conducted. 
+On this page, we discuss an overview of text generation, case studies illustrating real world-applications of text generation in the banking industry, literature review conducted, and our implementation in the project. 
 
 
 
