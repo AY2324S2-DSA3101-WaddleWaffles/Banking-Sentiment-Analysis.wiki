@@ -48,7 +48,7 @@ The first tab, labelled *Statistics* would host six components. These components
 
 ### Second Tab: *Product Reviews*
 
-To analyse reviews individually, we designed the second tab titled "Product Reviews." This page features three components, each tailored to facilitate thorough evaluation of individual reviews:
+To analyse reviews individually, we designed the second tab titled *Product Reviews*. This page features three components, each tailored to facilitate thorough evaluation of individual reviews:
 
 <p align="center">
   <img src="https://gcdnb.pbrd.co/images/iHgRKL2w0z3B.png?o=1" width="600">
@@ -129,7 +129,7 @@ To match the theme of the GXS website, we implemented the tabs in dark theme, wi
 Previously, line graphs in the *Statistics* tab (currently 1 in *Overview* and another in *Comparison*) could only be aggregated by months, limiting insights when filtering date ranges within a month to a single data point. To enhance granularity, we proposed aggregating values by week when users filter for 90 days or less; otherwise, by month. The aggregation starts from the Monday of the week. This enables identifying smaller variations or anomalies overlooked with monthly aggregation.
 
 ### Changes in Overview Tab
-In addition, the *Percentage by Sentiment* line graph was replaced with actual insights grouped by Negative, Positive and Topic classes. To emphasise ratings, the component will generate perceptions on reviewed topics, tagged with rating values aiding decision-making and improvements in application stability, security and user interface. The initial line graph displayed the percentage of Positive, Neutral and Negative at any point in time. However, this information overlapped with the Average Ratings line graph – both are correlated. This redundancy led to its removal, as higher ratings in December 2023 (e.g., 4.5/5) would intuitively yield a higher percentage of positive reviews, and vice versa.
+In addition, the *Percentage by Sentiment* line graph was replaced with actual insights grouped by Negative, Positive and Topic classes. To emphasise ratings, the component will generate perceptions on reviewed topics, tagged with rating values aiding decision-making and improvements in application stability, security and user interface. The initial line graph displayed the percentage of Positive, Neutral and Negative at any point in time. However, this information overlapped with the *Average Ratings* line graph – both are correlated. This redundancy led to its removal, as higher ratings in December 2023 (e.g., 4.5/5) would intuitively yield a higher percentage of positive reviews, and vice versa.
 
 We also adjusted the donut chart to indicate “(out of 5 stars)” beside the chart for better clarity.
 
@@ -157,7 +157,7 @@ Our product has garnered positive feedback from our peers and professor during t
 
 ## Final Modifications
 
-To tackle the problems observed from the roadshow, our team resolved the issue of the date axis and renamed the title of the original reviews component to ‘GXS Bank Reviews’.
+To tackle the problems observed from the roadshow, our team resolved the issue of the date axis and renamed the title of the *Original Reviews* component to ‘GXS Bank Reviews’.
 
 <p align="center">
   <img src="https://gcdnb.pbrd.co/images/00wW7FwJEfZ2.png?o=1 " alt="x-axis label orientation">
@@ -169,13 +169,13 @@ Another problem was the insufficient space in the line chart of the *Comparison*
   <img src="https://gcdnb.pbrd.co/images/VkG3zovNAUgN.png?o=1 " alt="topic filter">
 </p>
 
-Next, we added an option for users to filter by topics (e.g. services, login and security) for 2 components - *Sentiment by Topic* barchart in *Overview* and *Original Reviews* in *Product Reviews*, making our dashboard more interactive.
+Next, we added an option for users to filter by topics (e.g. services, login and security) for 2 components - *Sentiment by Topic* bar chart in *Overview* and *Original Reviews* in *Product Reviews*, making our dashboard more interactive.
 
 <p align="center">
   <img src="https://gcdnb.pbrd.co/images/kECPxPAwIhG9.png?o=1" alt="info button">
 </p>
 
-To provide clarity about the change in axis scaling for the charts with time-series analysis according to user-selected date intervals, we added an *Info* icon to provide information on when ratings are aggregated weekly (<3 months interval) and monthly (> 3 months interval).
+To provide clarity about the change in axis scaling for the charts with time-series analysis according to user-selected date intervals, we added an *Info* icon to provide information on when ratings are aggregated weekly (<= 3 months interval) and monthly (> 3 months interval).
 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
