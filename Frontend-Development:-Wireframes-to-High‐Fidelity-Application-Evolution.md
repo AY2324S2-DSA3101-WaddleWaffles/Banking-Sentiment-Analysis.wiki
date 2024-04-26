@@ -29,7 +29,7 @@ We initially structured the dashboard with two tabs. A date filter feature enabl
 
 ### First tab - *Statistics*
 
-The first tab, labelled "Statistics," would host six components. These components present statistical information through bar graphs and line charts, providing users with an overview of sentiment analysis:
+The first tab, labelled *Statistics* would host six components. These components present statistical information through bar graphs and line charts, providing users with an overview of sentiment analysis:
 
 **1. Numerical depiction of total number of GXS bank reviews**
 
@@ -46,7 +46,7 @@ The first tab, labelled "Statistics," would host six components. These component
 
 **6. Bar Chart of sentiment composition across different banks:** To allow viewers to quickly understand the overall sentiment trend towards each bank, enabling comparisons between them.
 
-### Second tab - "Product Reviews"
+### Second tab - *Product Reviews*
 
 To analyse reviews individually, we designed the second tab titled "Product Reviews." This page features three components, each tailored to facilitate thorough evaluation of individual reviews:
 
