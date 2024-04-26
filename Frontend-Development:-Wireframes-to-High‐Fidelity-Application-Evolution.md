@@ -51,11 +51,11 @@ The first tab, labelled *Statistics* would host six components. These components
 To analyse reviews individually, we designed the second tab titled "Product Reviews." This page features three components, each tailored to facilitate thorough evaluation of individual reviews:
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/iHgRKL2w0z3B.png?o=1" width="500">
+  <img src="https://gcdnb.pbrd.co/images/iHgRKL2w0z3B.png?o=1" width="600">
 </p>
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/Qdzh4k0DyydS.png?o=1" width="500">
+  <img src="https://gcdnb.pbrd.co/images/Qdzh4k0DyydS.png?o=1" width="600">
 </p>
 
 **1. Table of Original reviews**
@@ -81,7 +81,7 @@ Upon launching the first prototype frontend webpage, we arranged feedback sessio
 **Feedback 1:**
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/vtIaBsztWVvH.png?o=1" alt="sentiment analysis bar chart" width="500">
+  <img src="https://gcdnb.pbrd.co/images/vtIaBsztWVvH.png?o=1" alt="sentiment analysis bar chart" width="600">
 </p>
 
 Dashboard lacked directness in communicating insights to users. The graphs required users to infer insights cumbersomely by themselves. For instance, the initial comparison analysis graph lacked contextual implications. To address this limitation, one potential approach is to implement a tagging system explicitly stating insights such as, *"OCBC is receiving higher positive feedback compared to GXS. The positivity primarily stems from feedback tagged under 'FEATURES'. GXS may consider conducting feature comparisons with OCBC"*. 
@@ -89,7 +89,7 @@ Dashboard lacked directness in communicating insights to users. The graphs requi
 **Feedback 2:**
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/wxmA13y3vF8l.png?o=1" alt="word cloud" width="500">
+  <img src="https://gcdnb.pbrd.co/images/wxmA13y3vF8l.png?o=1" alt="word cloud" width="600">
 </p>
 
 
@@ -117,7 +117,7 @@ Post feedback, we implemented three separate tabs, fulfilling each primary objec
 
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/sFXwRmlsTLzK.jpg?o=1" width="500">
+  <img src="https://gcdnb.pbrd.co/images/sFXwRmlsTLzK.jpg?o=1" width="600">
 </p>
 
 ### Changes across all components
@@ -136,7 +136,7 @@ We also adjusted the donut chart to indicate “(out of 5 stars)” beside the c
 ### Replacing word cloud
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/Mh0sZmv8aqQd.png?o=1" alt="topwords" width="500">
+  <img src="https://gcdnb.pbrd.co/images/Mh0sZmv8aqQd.png?o=1" alt="topwords" width="600">
 </p>
 
 While word clouds provide a quick visualisation of word frequency, we sought a more detailed analysis by showcasing important word frequencies for all reviewed features. Given the varying number of available features, generating word clouds for each feature would result in cluttered visuals, as mentioned in our first user interview. Hence, we replaced the word cloud with the top words of higher frequencies and higher sentiment significance, presenting the words directly, allowing for a more straightforward and visually-engaging approach.
