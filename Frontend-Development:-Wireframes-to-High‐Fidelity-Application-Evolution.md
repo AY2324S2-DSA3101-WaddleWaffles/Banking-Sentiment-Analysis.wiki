@@ -105,7 +105,7 @@ The word cloud was found to be ineffective in conveying their intended messages.
 
 <!-- SECOND PROTOTYPE -->
 
-## Second Protoype
+## Second Prototype
 
 Post feedback, we implemented three separate tabs, fulfilling each primary objective.
 
