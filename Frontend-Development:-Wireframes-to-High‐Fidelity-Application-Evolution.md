@@ -123,7 +123,7 @@ Post feedback, we implemented three separate tabs, fulfilling each primary objec
 ### Changes across all components
 Generated insights are added for all three tabs for a more comprehensive understanding of how users find the bank’s application, along with suggestions targeting the previously identified negative areas (in *Product Reviews*).
 
-To match the theme of the GXS website, we implemented the tabs in dark theme. This also allows for greater contrast between the background and the chart components, thereby drawing more attention.
+To match the theme of the GXS website, we implemented the tabs in dark theme, with colours inspired from other dashboards (ThemeForest, n.d.). This also allows for greater contrast between the background and the chart components, thereby drawing more attention.
 
 ### Changes in Date Filter and line graphs
 Previously, line graphs in the *Statistics* tab (currently 1 in *Overview* and another in *Comparison*) could only be aggregated by months, limiting insights when filtering date ranges within a month to a single data point. To enhance granularity, we proposed aggregating values by week when users filter for 90 days or less; otherwise, by month. The aggregation starts from the Monday of the week. This enables identifying smaller variations or anomalies overlooked with monthly aggregation.
@@ -181,3 +181,6 @@ To provide clarity about the change in axis scaling for the charts with time-ser
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## References
+
+Frontend Dashboard Website Templates | ThemeForest. (n.d.). Www.Google.Com. Retrieved April 26, 2024, from 
+https://www.google.com/imgres?imgurl=https://themeforest.img.customer.envatousercontent.com/files/446676596/03_preview.png?auto%3Dcompress%252Cformat%26fit%3Dcrop%26crop%3Dtop%26w%3D590%26h%3D300%26s%3D429b8376ac03bc24029e9351e2b37546&tbnid=vY9uXqMjjj7_zM&vet=1&imgrefurl=https://themeforest.net/search/frontend%2520dashboard&docid=2G2K2n5tjhOjyM&w=590&h=300&source=sh/x/im/can/1&kgs=16d6cb2f90b7f0c5&shem=abme,trie&sfr=vfe 
