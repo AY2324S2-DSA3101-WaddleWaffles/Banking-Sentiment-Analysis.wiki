@@ -220,18 +220,17 @@ The Navigation Bar facilitates tab switching through button presses and provides
 
 Within the header, users can adjust the date range using the Calendar pop-up in the date filter component. Selecting a range filters all dashboard components accordingly. 
 
-<p align="center">
-   <div style="text-align: center, align-items: center">
+   <div align="center">
      <img src="https://gcdnb.pbrd.co/images/vgrDvWMqoggd.png?o=1" alt="refreshbutton-1" width="400">
      <p><em>Notification that will appear if there are no new reviews</em></p>
    </div>
 
 
-   <div style="text-align: center, align-items: center">
+   <div align="center">
      <img src="https://gcdnb.pbrd.co/images/GN1pWSJKHoWO.png?o=1" alt="refreshbutton-2" width="400">
      <p><em>Notification that will appear if there are new reviews</em></p>
   </div>
-</p>
+
 
 Next, the “Refresh Database” button allows for a near real-time analysis by fetching the latest reviews from data sources and updating the dashboard with the most recent data. If there are **no new reviews** to be fetched, a notification beside the button will indicate that the database is already up-to-date. If **there are reviews** to be fetched, the notification will reflect the time the user refreshed the database. For both situations, the notification will show the date of the latest review in the database (“Last review as of: ...”).
 
