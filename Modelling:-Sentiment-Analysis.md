@@ -86,6 +86,21 @@ Three techniques were evaluated for sentiment analysis, each offering different 
 
 In our evaluation of the various models using a curated testing dataset, BERTweet emerged as the top performer across all assessed metrics, as evidenced by the generated plots. In particular, BERTweet performed the best in terms of recall, where it demonstrated a strong ability to detect negative sentiment accurately, thereby reducing the chance of missing critical negative feedback. This strength is especially valuable for applications where capturing all nuances of sentiment, particularly negative ones, is crucial for actionable insights and decision-making.
 
+
+## Usage in the Project
+
+By utilising the `transformers` library, specifically the `pipeline` module (details [here](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/blob/main/server/models/sentiment_analysis_model.py)), we conveniently make use of `finiteautomata/bertweet-base-sentiment-analysis` model for our sentiment analysis:
+```
+self.pipe = pipeline("text-classification", model="finiteautomata/bertweet-base-sentiment-analysis", top_k=None, truncation=True)
+```
+
+The pipeline is then called with the review to analyse:
+```
+categories = self.pipe(review)
+```
+
+The results are then compiled and used within our data pipeline.
+
 ## References 
 
 Bajaj, A. (2023, April 19). [Can Python understand human feelings through words? – A brief intro to NLP and VADER Sentiment Analysis.]( https://www.analyticsvidhya.com/blog/2021/06/vader-for-sentiment-analysis/) Analytics Vidhya.
