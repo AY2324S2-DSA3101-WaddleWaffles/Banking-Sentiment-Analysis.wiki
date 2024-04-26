@@ -82,11 +82,52 @@ To assess the models' ability to recognise trends and generate logical outputs, 
 
 _"You are an analyst from GXS Bank. Help me describe what you see in terms of trend with this JSON format: {"Positive Insights": <Paragraph>, "Negative Insights": <Paragraph>, "Topic Insights": <Paragraph>}. Do not put extra words like 'Based on...'. Output STRICTLY in JSON ONLY. Do not talk about null data. The following is the overall data acquired from our banking application: {'Jan 2024': 4, 'Feb 2024': 3.6, 'Mar 2024': 3.2, 'Apr 2024': 2, 'May 2024': 3.8, 'Jun 2024': 4.5, 'July 2024': 4.5, 'Aug 2024': 4.2, 'Sep 2024': 3, 'Oct 2024': 4, 'Nov 2024': 3.7, 'Dec 2024': 4.1}."_
 
+Details of the output are [here](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/blob/main/server/evaluations/text_generation_model_analysis/text_generation.ipynb).
+
 1. **Output Coherence**: In terms of output coherence, Mixtral-8x7B-Instruct-v0.1 provided the most coherent response, accurately identifying trends and generating JSON format output for conversion. GPT-2, on the other hand, simply repeated the prompt without meaningful trend recognition, while Gemma-2b-it struggled to discern numerical trends.
 
 2. **Inference Time**: Regarding inference time, Mixtral-8x7B-Instruct-v0.1 was the fastest, taking 14 seconds due to its cloud-based inference. GPT-2 was also relatively fast, completing inference in 30 seconds since it was executed locally. Gemma-2b-it took significantly longer—16 minutes and 32 seconds—likely due to a lack of GPU support.
 
 Thus, Mixtral-8x7B-Instruct-v0.1 emerged as the best choice for our product, offering a good balance of performance and speed through its cloud-based inference capabilities.
+
+
+## Usage in the Project
+
+### The Model Itself
+The H2OGPTE client is utilised within the project for text generation (details [here](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/blob/main/server/models/text_generation_model.py)). We first initialise the `H2OGPTE` class with our API key:
+```
+self.client = H2OGPTE(address='https://h2ogpte.genai.h2o.ai', api_key=api_key)
+```
+
+We then input our prompt to generate insights from the text generation model:
+```
+session_id = self.client.create_chat_session()
+response = session.query(prompt, timeout=70, rag_config={"rag_type": "llm_only", "llm": ..., "max_new_tokens": ...})
+```
+Adjust the configuration accordingly to suit your needs. In our case, we used Mixtral LLM and 1024 max new tokens to control the output length.
+
+The results are then compiled and used within our data pipeline.
+
+### The prompt
+
+Based on the type of query we want, we curate different prompts for the model (details [here](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/blob/main/server/inquirer/inquirer.py)).
+
+```
+self.insights_output = "{\"Positive Insights\": <Paragraph>, \"Negative Insights\": <Paragraph>, \"Topic Insights\": <Paragraph>}. "
+self.comparison_output = "{\"Better Topics\": {<Topic>: <Paragraph on why>, <Topic>: <Paragraph on why>, ...}, \"Worse Topics\": {<Topic>: <Paragraph on why>, <Topic>: <Paragraph on why>, ...}}. "
+self.suggestions_output = "{<Topic>: <Suggestion>, <Topic>: <Suggestion>,...}. "
+
+self.main_data_prompt = lambda data: f"The following is the overall data acquired from our banking application: {data}."
+self.topic_data_prompt = lambda bank, topic, data: f"This is the ratings for the {topic} of the {bank} application: {data}."
+self.insights_prompt = lambda format: f"You are an analyst from GXS Bank. Help me describe what you see in terms of trend with this JSON format: {format}"
+self.comparison_prompt = lambda format: f"You are an analyst from GXS Bank. Help me compare performance of topics with the other bank using this JSON format: {format}"
+self.suggestions_prompt = lambda format: f"You are an analyst from GXS Bank. Based on the poor/negative topics picked up, suggest and recommend solutions to them using this JSON format: {format}"
+
+self.rules_prompt = "Do not put extra words like 'Based on...'. Output STRICTLY in JSON ONLY. Do not talk about null data."
+```
+
+By mixing and matching based on inquiry type (Insights, Comparisons, Suggestions), we have a fixed prompt structure used for our model.
+
 
 ## References 
 
