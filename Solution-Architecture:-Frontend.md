@@ -172,7 +172,7 @@ The third tab holds three components, offering an in-depth analysis pertaining t
 
 
 <p align="center">
-  <img src="https://gcdnb.pbrd.co/images/cxQZw7KePHen.png?o=1" alt="bankreviews" width="400">
+  <img src="https://gcdnb.pbrd.co/images/rTy9jYNT3MqC.png?o=1" alt="bankreviews" width="400">
 </p>
 
 
