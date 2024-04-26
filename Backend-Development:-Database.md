@@ -37,7 +37,7 @@ Our database schema is structured to efficiently manage the review data we colle
 - **banks**: List of banks that have application reviews scraped.
 - **responses**: All the reviews that were collected and modelled.
 
-### sample Collection
+### `sample` Collection
 
 - **banks**: List of banks that have reviews in the sample data.
 - **responses**: Sample data utilised by Frontend while Backend was under development.
