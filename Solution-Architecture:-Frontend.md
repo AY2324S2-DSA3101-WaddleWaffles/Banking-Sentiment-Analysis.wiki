@@ -42,7 +42,7 @@ Our dashboard serves as a comprehensive tool, offering insights and analysis cru
 Tooltips have been implemented for most charts on the *Overview* and *Comparison* tabs to improve understanding of the values displayed. This helps users interpret the data accurately. Moreover, tooltips make our dashboard more interactive by allowing users to hover over elements and instantly access relevant details, engaging users and facilitating a hands-on approach (Shah, 2023).
 
 ### GXS Bank Sentiment Overview 
-![Product Screen Shot][product-page1]
+![Product Screen Shot][product-page1] 
 The first tab of our dashboard provides a holistic overview of the sentiment ratings attributed to GXS Bank. 
 
 
@@ -51,9 +51,9 @@ The first tab of our dashboard provides a holistic overview of the sentiment rat
 
 **2. Line chart for time series analysis:** 
 
-![line chart][overview-linechart]
+<p align="center"> <img-src= "[overview-linechart]"/> </p>
 
-![info button][infobutton]
+<p align="center"> <img-src= "[infobutton]"/> </p>
 
 This chart offers a dynamic portrayal of trends in average rating over time, displaying data points aggregated by week for a date range of 90 days or less, and by month for longer periods. The dates on the x-axis represent the Monday of each week, with a Popover info button available for users to clarify the change in scale of the x-axis according to the selected date period, preventing misinterpretation of data.
 
