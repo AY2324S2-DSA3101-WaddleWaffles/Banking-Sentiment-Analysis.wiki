@@ -64,6 +64,16 @@ At the core of our backend architecture lies a Flask application, `server.py`, w
 
 4. **API Endpoints**: The Flask application exposes API endpoints that enable communication between the backend system and the frontend. These endpoints serve as the interface through which users interact with the system, executing various functions and retrieving relevant information.
 
+## Data Flow Pathways
+
+Under the server, there are essentially three main data pathways that can be executed:
+
+1. **Retrieval of aggregated reviews**: Any regular API calls to get aggregated data will first involve the DataManager in `database_pipeline.py` retrieving the necessary review data from the cloud database. Afterward, depending on the parameters used in the API call, the DataProcessor in `data_processor.py` will aggregate and format the data to be sent to the frontend.
+
+2. **Generation of Insights/Comparisons/Suggestions**: API calls requesting for textual inquiries follow a similar process as in (1). Except, the retrieved review data is instead fed into the Inquirer in `inquirer.py` with a curated prompt. The output of the model is then directly converted to a JavaScript Object Notation (JSON) object and sent to the frontend.
+
+3. **Updating of database**: The API call to update the database with new data will trigger this pathway. The initialised DataUpdater in `database_updater.py` encapsulates the whole process. Within, the ScrapePipeline in `scrape_pipeline.py` first retrieves the latest reviews from review sources, while ensuring previously scraped reviews are not part of this new batch. After processing the data, the reviews are fed into the SentimentAnalysisModel in `sentiment_analysis_model.py`, TopicModel in `topic_model.py`, and Explainer in `explainer.py` sequentially to obtain the reviews’ sentiment, topics, and associated words. This freshly modelled data is finally stored in the database.
+
 ## Advantages of Flask-Based Microservice Architecture
 
 ### Modularity
