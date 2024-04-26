@@ -1,4 +1,4 @@
-On this page, we explore the purpose of topic modelling, showcase its use cases, and evaluate different methodologies for topic modelling.
+On this page, we explore the purpose of topic modelling, showcase its use cases, evaluate different methodologies for topic modelling, and outline the use of topic modelling in our project.
 
 ## What is Topic Modelling?
 <div align="center"> 
