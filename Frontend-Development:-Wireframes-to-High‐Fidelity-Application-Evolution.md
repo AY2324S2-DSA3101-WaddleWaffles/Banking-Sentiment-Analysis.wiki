@@ -25,7 +25,11 @@ On this page, we cover our frontend devlopment process - user interviews, our di
   <img src="https://gcdnb.pbrd.co/images/V9M9bYvFcnZw.png?o=1" width="500">
 </p>
 
-We initially structured the dashboard with two tabs. A date filter feature enables users to select reviews from specified date ranges across both pages. The first tab, labelled "Statistics," would host six components. These components present statistical information through bar graphs and line charts, providing users with an overview of sentiment analysis:
+We initially structured the dashboard with two tabs. A date filter feature enables users to select reviews from specified date ranges across both pages. 
+
+### First tab - "Statistics"
+
+The first tab, labelled "Statistics," would host six components. These components present statistical information through bar graphs and line charts, providing users with an overview of sentiment analysis:
 
 **1. Numerical depiction of total number of GXS bank reviews**
 
@@ -48,6 +52,7 @@ To discern negatively reviewed features for improvement and positively reviewed 
 
 To allow viewers to quickly understand the overall sentiment trend towards each bank, enabling comparisons between them.
 
+### Second tab - "Product Reviews"
 
 To analyse reviews individually, we designed the second tab titled "Product Reviews." This page features three components, each tailored to facilitate thorough evaluation of individual reviews:
 
@@ -104,14 +109,47 @@ The word cloud was found to be ineffective in conveying their intended messages.
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
-<! -- Second Prototype -->
+<!-- SECOND PROTOTYPE -->
 
 ## Second Protoype
+
+Post feedback, we implemented three separate tabs, fulfilling each primary objective.
+
+**1. Enhance customer understanding (*Overview*)**: To provide the CX team to gather insights, sentiments and possible areas of improvement in general based on customer reviews
+
+**2. Comparative Analysis (*Comparison*)**: Enables the CX team to assess their ranking among competitor banks and identify particular areas for enhancement 
+
+**3. Improved Service Excellence through Data-Driven Insights (*Product Reviews*)**: Generate potential solutions provided by LLMs to address challenges faced by customers
+
+
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/Z0JSeFAf9rpF.png?o=1" width="400">
+</p>
+
+### Changes across all components
+Generated insights are added for all three tabs for a more comprehensive understanding of how users find the bank’s application, along with suggestions targeting the previously identified negative areas (in *Product Reviews*).
+
+To match the theme of the GXS website, we implemented the tabs in dark theme. This also allows for greater contrast between the background and the chart components, thereby drawing more attention.
+
+### Changes in Date Filter and line graphs
+Previously, line graphs in the *Statistics* tab (currently 1 in *Overview* and another in *Comparison*) could only be aggregated by months, limiting insights when filtering date ranges within a month to a single data point. To enhance granularity, we proposed aggregating values by week when users filter for 90 days or less; otherwise, by month. The aggregation starts from the Monday of the week. This enables identifying smaller variations or anomalies overlooked with monthly aggregation.
+
+### Changes in Overview Tab
+In addition, the *Percentage by Sentiment* line graph was replaced with actual insights grouped by Negative, Positive and Topic classes. To emphasise ratings, the component will generate perceptions on reviewed topics, tagged with rating values aiding decision-making and improvements in application stability, security and user interface. The initial line graph displayed the percentage of Positive, Neutral and Negative at any point in time. However, this information overlapped with the Average Ratings line graph – both are correlated. This redundancy led to its removal, as higher ratings in December 2023 (e.g., 4.5/5) would intuitively yield a higher percentage of positive reviews, and vice versa.
+
+We also adjusted the donut chart to indicate “(out of 5 stars)” beside the chart for better clarity.
+
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/Mh0sZmv8aqQd.png?o=1" alt="topwords" width="400">
+</p>
+
+### Replacing word cloud
+While word clouds provide a quick visualisation of word frequency, we sought a more detailed analysis by showcasing important word frequencies for all reviewed features. Given the varying number of available features, generating word clouds for each feature would result in cluttered visuals, as mentioned in our first user interview. Hence, we replaced the word cloud with the top words of higher frequencies and higher sentiment significance, presenting the words directly, allowing for a more straightforward and visually-engaging approach.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
-<! -- Second User Interview -->
+<!-- SECOND USER INTERVIEW -->
 
 ## Second User Interview and Feedback
 
@@ -123,6 +161,27 @@ Our product has garnered positive feedback from our peers and professor during t
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Final Modifications
+
+To tackle the problems observed from the roadshow, our team resolved the issue of the date axis and renamed the title of the original reviews component to ‘GXS Bank Reviews’.
+
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/00wW7FwJEfZ2.png?o=1 " alt="x-axis label orientation">
+</p>
+
+Another problem was the insufficient space in the line chart of the *Comparison* tab, which led to uneven spacing and missing x-axis labels.We hence abbreviated the date and adjusted the orientation of the labels. 
+
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/VkG3zovNAUgN.png?o=1 " alt="topic filter">
+</p>
+
+Next, we added an option for users to filter by topics (e.g. services, login and security) for 2 components - *Sentiment by Topic* barchart in *Overview* and *Original Reviews* in *Product Reviews*, making our dashboard more interactive.
+
+<p align="center">
+  <img src="https://gcdnb.pbrd.co/images/kECPxPAwIhG9.png?o=1" alt="info button">
+</p>
+
+To provide clarity about the change in axis scaling for the charts with time-series analysis according to user-selected date intervals, we added an *Info* icon to provide information on when ratings are aggregated weekly (<3 months interval) and monthly (> 3 months interval).
+
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
