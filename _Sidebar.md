@@ -13,7 +13,7 @@
 
 ## Development Practices
 
-[Containerisation](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/wiki/Development-Practices:-Containerisation-&-Local-Deployment)
+[Containerisation & Local Deployment Steps](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/wiki/Development-Practices:-Containerisation-&-Local-Deployment)
 
 [Unit Testing](https://github.com/AY2324S2-DSA3101-WaddleWaffles/Banking-Sentiment-Analysis/wiki/Development-Practices:-Unit-Testing)
 
