@@ -12,7 +12,7 @@ MongoDB Atlas offers several advantages over storing data locally, particularly 
 
 ### Scalability
 
-One of the primary reasons for choosing MongoDB Atlas is its exceptional scalability. Unlike traditional local storage solutions, MongoDB Atlas allows our database to expand to accommodate increased data volumes and processing demands. This scalability ensures that our database can grow alongside our needs without compromising performance.
+One of the primary reasons for choosing MongoDB Atlas is its exceptional scalability. Unlike traditional local storage solutions, MongoDB Atlas allows our database to expand to accommodate increased data volumes and processing demands (Ermakov, 2023). This scalability ensures that our database can grow alongside our needs without compromising performance.
 
 ### Performance
 
@@ -45,3 +45,7 @@ Our database schema is structured to efficiently manage the review data we colle
 ## Conclusion
 
 MongoDB Atlas provides the scalability and performance required to effectively manage our large and dynamic review data. Its cloud-based architecture ensures that our database can adapt to our evolving needs, making it the ideal choice for our storage solution.
+
+
+## References
+Ermakov, D. (2024, April 3). [Cloud-based vs Traditional databases: which one should you choose?](https://wearebrain.com/blog/cloud-based-vs-traditional-databases-comparison) WeAreBrain.
