@@ -40,17 +40,11 @@ The first tab, labelled "Statistics," would host six components. These component
 - Incorporated filters for different banks (major banks such as UOB, OCBC and DBS), reviewed features and source of reviews integrated, offering more focused and in-depth analysis.
 - To identify inherent trends of review sentiments over time.
 
-**4. Time-series line chart for review ratings across different banks**
+**4. Time-series line chart for review ratings across different banks:** To access the ranking of GXS banks among the major banks in Singapore over time.
 
-To access the ranking of GXS banks among the major banks in Singapore over time.
+**5. Bar Chart of sentiment composition for various reviewed features:** To discern negatively reviewed features for improvement and positively reviewed features for positive reinforcement.
 
-**5. Bar Chart of sentiment composition for various reviewed features**
-
-To discern negatively reviewed features for improvement and positively reviewed features for positive reinforcement.
-
-**6. Bar Chart of sentiment composition across different banks**
-
-To allow viewers to quickly understand the overall sentiment trend towards each bank, enabling comparisons between them.
+**6. Bar Chart of sentiment composition across different banks:** To allow viewers to quickly understand the overall sentiment trend towards each bank, enabling comparisons between them.
 
 ### Second tab - "Product Reviews"
 
