@@ -27,7 +27,7 @@ On this page, we cover our frontend devlopment process - user interviews, our di
 
 We initially structured the dashboard with two tabs. A date filter feature enables users to select reviews from specified date ranges across both pages. 
 
-### First tab - *Statistics*
+### First Tab: *Statistics*
 
 The first tab, labelled *Statistics* would host six components. These components present statistical information through bar graphs and line charts, providing users with an overview of sentiment analysis:
 
@@ -46,7 +46,7 @@ The first tab, labelled *Statistics* would host six components. These components
 
 **6. Bar Chart of sentiment composition across different banks:** To allow viewers to quickly understand the overall sentiment trend towards each bank, enabling comparisons between them.
 
-### Second tab - *Product Reviews*
+### Second Tab: *Product Reviews*
 
 To analyse reviews individually, we designed the second tab titled "Product Reviews." This page features three components, each tailored to facilitate thorough evaluation of individual reviews:
 
