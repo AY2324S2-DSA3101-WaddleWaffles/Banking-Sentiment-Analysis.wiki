@@ -180,7 +180,8 @@ With a user-centric design and actionable insights, our dashboard empowers stake
 
 <!-- REFERENCES -->
 ## References
-Shah,V (2023). What is an interactive dashboard? A complete overview. ThoughSpot. https://www.thoughtspot.com/data-trends/dashboard/interactive-dashboard
+Shah, V. (2023, November 29). What is an interactive dashboard? A complete overview. ThoughtSpot. https://www.thoughtspot.com/data-trends/dashboard/interactive-dashboard
+
 
 Fass, M (n.d.) Colour Theory in Dashboard Design. Fresh BI. https://www.freshbi.com/blogs/color-theory-in-dashboard-design
 
