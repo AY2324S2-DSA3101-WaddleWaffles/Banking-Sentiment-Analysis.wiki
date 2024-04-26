@@ -19,7 +19,7 @@ On this page, we will discuss the architecture we utilised for the frontend and 
 <!-- SOLUTION ARCHITECTURE -->
 ## Solution Architecture
 ![Solution Architecture][solution-architecture]
-The frontend architecture embraces a component-based approach, each responsible for a specific piece of functionality or UI element.This design paradigm enables easier management, maintenance, and scalability of the application, fostering a more organised and efficient development process.
+The frontend architecture embraces a component-based approach, each responsible for a specific piece of functionality or UI element. This design paradigm enables easier management, maintenance, and scalability of the application, fostering a more organised and efficient development process.
 
 <!-- DIRECTORY STRUCTURE -->
 ## Directory Structure
@@ -64,7 +64,7 @@ Tooltips have been implemented for most charts on the *Overview* and *Comparison
 The first tab of our dashboard provides a holistic overview of the sentiment ratings attributed to GXS Bank. 
 
 
-#### Components: 
+#### Components
 **1. Total number of reviews:**  Users can reference the total number of reviews displayed at the top of the tab to better understand the percentage in relation to absolute numbers.
 
 **2. Line chart for time series analysis:** 
@@ -87,7 +87,7 @@ This chart offers a dynamic portrayal of trends in average rating over time, dis
 
 This chart provides users with an immediate overview of the application's sentiments based on the average rating.
 
-4. **Bar chart for sentiment analysis by topic:** 
+**4. Bar chart for sentiment analysis by topic:** 
 
 <p align="center">
   <img src="https://gcdnb.pbrd.co/images/x61KuIYZ9yL6.jpg?o=1" width="500">
@@ -110,22 +110,22 @@ Users can utilise this filter to select specific features for inspection from th
 </p>
 
 Insights are tagged with corresponding ratings and grouped into three main categories: 
-- Negative: Identifies areas with relatively low ratings; 
-- Positive: Highlights areas users found useful or good;
+- Negative: Identifies areas with relatively low ratings
+- Positive: Highlights areas users found useful or good
 - Topic: Provides a general census of areas needing further improvement despite improvements in ratings.
 These insights enable the CX team to quickly identify areas of improvement, reinforce successful features and understand overarching trends. Coupled with the original reviews in the *Product Reviews* tab, the team can understand specifically why they are lacking in certain areas and implement solutions accordingly.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<! -- Comparison -- >
+<!-- Comparison -->
 ### Comparative Analysis with Other Banks
 ![Product Screen Shot][product-page2]
 
-Our second tab facilitates a comparative analysis of GXS Bank against competitors, offering interactive visualisations to assess key performance indicators. (Fig. X)
+Our second tab facilitates a comparative analysis of GXS Bank against competitors, offering interactive visualisations to assess key performance indicators.
 
 #### Components
 
-**1. Time Series Analysis of Ratings :**  
+**1. Time Series Analysis of Ratings:**  
 
 <p align="center">
   <img src="https://gcdnb.pbrd.co/images/7UM91DVx2RD5.png?o=1" alt="timeseries" width="700">
@@ -185,7 +185,7 @@ This component provides users with access to the GXS bank’s original reviews f
 In summary, this collation of original reviews aids in gaining first hand insights into customer sentiment and experiences, identifying ongoing issues as well as verifying analysis accuracy.
 
 
- **2. Top Words::** 
+ **2. Top Words:** 
 
 
 <p align="center">
@@ -196,7 +196,7 @@ In summary, this collation of original reviews aids in gaining first hand insigh
 The component offers users a selection of the prevalent words within the reviews, focusing on those significant for sentiment evaluation. Words with higher frequencies are extracted for presentation, with icons representing the features integrated alongside. This approach furnishes a concise summary of the review texts, enabling the users to learn specific concerns at just one glance.
 
 
-3. **Suggestions for Different Areas:** 
+**3. Suggestions for Different Areas:** 
 <p align="center">
   <img src="https://gcdnb.pbrd.co/images/FSo9WmH8EH2A.png?o=1" alt="suggestions" width="400">
 </p>
@@ -233,7 +233,7 @@ Within the header, users can adjust the date range using the Calendar pop-up in 
   </div>
 </p>
 
-Next, the “Refresh Database” button allows for a near real-time analysis by fetching the latest reviews from data sources and updating the dashboard with the most recent data. If there are **no new reviews* to be fetched, a notification beside the button will indicate that the database is already up-to-date. If **there are reviews** to be fetched, the notification will reflect the time the user refreshed the database. For both situations, the notification will show the date of the latest review in the database (“Last review as of: ...”).
+Next, the “Refresh Database” button allows for a near real-time analysis by fetching the latest reviews from data sources and updating the dashboard with the most recent data. If there are **no new reviews** to be fetched, a notification beside the button will indicate that the database is already up-to-date. If **there are reviews** to be fetched, the notification will reflect the time the user refreshed the database. For both situations, the notification will show the date of the latest review in the database (“Last review as of: ...”).
 
 With a user-centric design and actionable insights, our dashboard empowers stakeholders to make data-driven decisions, ultimately enhancing customer experience and driving business success. 
 
